@@ -57,7 +57,8 @@ If neither is set, the template uses the current project and create its own data
 ====
 
 [WARNING]
-Columns of type `BIGNUMERIC`, `GEOGRAPHY`, `JSON`, `INTERVAL` and `STRUCT` are not supported.
+Columns of type `RANGE` and `INTERVAL` are not supported. `STRUCT` values are only usable with custom Cypher query targets (node and relationship properties cannot store maps). The Neo4j `duration` type is also not supported. See xref:data-type-conversions.adoc[Data type conversions].
+
 
 [#source-full-example]
 === Example

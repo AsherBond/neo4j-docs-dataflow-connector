@@ -97,6 +97,7 @@ IMPORTANT: Property mapping types specified with `target_property_type` do not c
 
 When a Beam `MAP` value reaches the writer, only string keys are supported. Map values are recursively converted, and non-string keys fail to write.
 
+
 [#null-values]
 == Null values
 
